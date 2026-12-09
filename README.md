@@ -101,7 +101,7 @@ Full queries are in [`amlan_mohanty_end_to_end_guided_project.sql`](amlan_mohant
 
 The cleaned flat table was reshaped into a **star schema** so filters flow cleanly from descriptive tables into one central fact table.
 
-![Data model](images/data_model.png)
+![Data model](Data_model.png)
 
 | Table | Role | Key columns |
 |---|---|---|
