@@ -162,7 +162,7 @@ CONTAINS(
 
 ## 9. Dashboard
 
-![Customer Behavior Dashboard](images/dashboard.png)
+![Customer Behavior Dashboard](Customer%20Behavior%20Dashboard.png)
 
 **Filters:** Subscription Status, Gender, Category
 
